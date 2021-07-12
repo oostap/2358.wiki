@@ -1,2 +1,1 @@
-Основные ссылки:
-1. <a href="https://github.com/oostap/2358/wiki/Инструкция-к-2358">Инструкция</a>
+Всё тут: <a href="https://www.notion.so/oost-app-FAQ-d217a1333cfc4c9eb7b045310360db6f">инструкция 🙌🏻</a>
